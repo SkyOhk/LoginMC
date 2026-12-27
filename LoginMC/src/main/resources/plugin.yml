@@ -1,0 +1,29 @@
+name: LoginMC
+version: '${version}'
+main: dev.loginmc.LoginMC
+api-version: '26.1'
+description: Dialog based login plugin with AuthMe import and bot tag bypass.
+commands:
+  login:
+    description: Re-open the login screen
+  register:
+    description: Re-open the register screen
+  changepassword:
+    description: Change your password
+    usage: /changepassword <old> <new>
+  unregister:
+    description: Delete an account
+    usage: /unregister <player>
+    permission: loginmc.admin
+  loginmc:
+    description: LoginMC admin command
+    usage: /loginmc reload
+    permission: loginmc.admin
+  import-passwords:
+    description: Import AuthMe accounts from plugins/LoginMC/import
+    aliases: [importpasswords]
+    permission: loginmc.admin
+permissions:
+  loginmc.admin:
+    description: Admin commands
+    default: op

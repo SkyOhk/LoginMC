@@ -1,0 +1,50 @@
+# LoginMC config
+
+# Language file name inside plugins/LoginMC/lang (without .yml). tr and en are included.
+# To add your own: copy lang/tr.yml to lang/xx.yml, translate it, then set language: xx
+language: tr
+
+bypass:
+  # Players/bots with this vanilla tag (/tag <name> add vexbot) never see login or register.
+  tag: vexbot
+  # How long (ticks) to wait in blindness while checking for the tag every tick. 20 = 1 second.
+  wait-ticks: 20
+
+# Kick if the player has not logged in after this many seconds (counted from join).
+timeout-seconds: 60
+
+# A player may fail this many times and still log in; the next wrong password kicks.
+# (so a successful login can happen with 0 to this many failed attempts)
+max-failed-attempts: 3
+
+password:
+  min-length: 6
+  max-length: 32
+
+# 0 = unlimited accounts per IP (default). Set a number to limit registrations per IP.
+max-accounts-per-ip: 0
+
+# Skip the login screen if the player rejoins from the same IP within this many minutes.
+session:
+  enabled: true
+  minutes: 5
+
+# Big title/subtitle text on screen (login, register, welcome). Off = only the dialog screens.
+show-titles: false
+
+# While locked (after the bot tag check) the player is moved here so F3 shows fake coordinates.
+# They are sent back to their real position after login (or when they leave / the plugin stops).
+limbo:
+  enabled: true
+  world: ""      # empty = the main world
+  x: 0.5
+  y: 1000
+  z: 0.5
+
+# Blindness while locked (looks cool and hides the world until login).
+blind-while-locked: true
+
+# Commands usable before login.
+allowed-commands:
+  - login
+  - register
