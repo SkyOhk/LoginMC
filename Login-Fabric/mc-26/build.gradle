@@ -1,0 +1,42 @@
+plugins {
+    id 'net.fabricmc.fabric-loom'
+}
+
+base { archivesName = "LoginMC-fabric-26.x" }
+version = rootProject.mod_version
+
+sourceSets {
+    main {
+        java.srcDir '../shared/src/main/java'
+        resources.srcDir '../shared/src/main/resources'
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    // 26.x is unobfuscated: no mappings line, plain implementation instead of modImplementation
+    implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+
+    implementation "org.xerial:sqlite-jdbc:${rootProject.sqlite_version}"
+    include "org.xerial:sqlite-jdbc:${rootProject.sqlite_version}"
+}
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_25
+    targetCompatibility = JavaVersion.VERSION_25
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+}
+
+processResources {
+    inputs.property 'version', project.version
+    inputs.property 'mc_range', project.mc_range
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version, 'mc_range': project.mc_range
+    }
+}

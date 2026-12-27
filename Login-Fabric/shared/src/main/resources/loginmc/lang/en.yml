@@ -1,0 +1,68 @@
+dialog:
+  login:
+    title: "<gradient:#a855f7:#6366f1><bold>✦ LoginMC ✦</bold></gradient>"
+    body: "<gray>Welcome back, <white><player></white>!<newline><gray>Enter your password to continue."
+    password-label: "<white>Password"
+    button: "<green>Log in"
+  register:
+    title: "<gradient:#22d3ee:#6366f1><bold>✦ Register ✦</bold></gradient>"
+    body: "<gray>Welcome, <white><player></white>!<newline><gray>Choose a password to create your account.<newline><dark_gray>(at least <min> characters)"
+    password-label: "<white>Password"
+    confirm-label: "<white>Password (again)"
+    button: "<green>Register"
+  cancel: "<red>Cancel"
+
+error:
+  empty: "<red>✖ Password cannot be empty!"
+  wrong-password: "<red>✖ Wrong password! <gray>Attempts left: <white><left>"
+  too-short: "<red>✖ Password must be at least <min> characters!"
+  too-long: "<red>✖ Password can be at most <max> characters!"
+  mismatch: "<red>✖ Passwords do not match!"
+  ip-limit: "<red>✖ No more accounts can be created from this IP!"
+
+title:
+  login:
+    main: "<gradient:#a855f7:#6366f1><bold>Log in</bold></gradient>"
+    sub: "<gray>Type <white>/login <password></white>"
+  register:
+    main: "<gradient:#22d3ee:#6366f1><bold>Register</bold></gradient>"
+    sub: "<gray>Type <white>/register <password> <password></white>"
+  success:
+    main: "<gradient:#4ade80:#22d3ee><bold>Welcome!</bold></gradient>"
+    sub: "<white><player>"
+
+bossbar: "<light_purple>Time left to log in: <white><seconds>s"
+
+kick:
+  timeout: "<red>Login time expired!"
+  cancelled: "<red>Login cancelled."
+  wrong-password: "<red>Too many wrong passwords!"
+  already-online: "<red>Someone with this name is already in the game!"
+  error: "<red>Something went wrong, please rejoin."
+  unregistered: "<yellow>Your account was deleted. Rejoin to register again."
+
+msg:
+  session: "<green>Your session is still active, logged in automatically."
+  registered: "<green>You have registered successfully!"
+  logged-in: "<green>You have logged in successfully!"
+  locked-command: "<red>You cannot use commands before logging in!"
+  already-logged-in: "<yellow>You are already logged in."
+
+cmd:
+  players-only: "<red>Only players can use this command."
+  no-permission: "<red>You do not have permission to use this command."
+  no-account: "<red>Account not found."
+  changepassword:
+    usage: "<yellow>Usage: /changepassword <old> <new>"
+    wrong-old: "<red>Old password is wrong!"
+    changed: "<green>Your password was changed."
+  unregister:
+    done: "<green>Deleted the account of <player>."
+    not-found: "<red>No account with that name."
+  reload: "<green>LoginMC reloaded."
+  import:
+    unknown-source: "<red>Unknown source. Supported: <white>authme"
+    no-file: "<red>authme.db not found! Put it here: <white><path>"
+    started: "<yellow>Importing AuthMe data..."
+    done: "<green>Import finished: <white><imported></white> imported, <white><existing></white> already existed, <white><unsupported></white> unsupported passwords, <white><total></white> total."
+    error: "<red>Import failed, check the console."

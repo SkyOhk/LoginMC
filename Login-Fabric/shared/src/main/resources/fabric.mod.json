@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "loginmc",
+  "version": "${version}",
+  "name": "LoginMC",
+  "description": "Dialog based login/register with AuthMe import and a bot tag bypass.",
+  "authors": ["you"],
+  "environment": "server",
+  "entrypoints": {
+    "main": ["dev.loginmc.LoginMod"]
+  },
+  "mixins": ["loginmc.mixins.json", "loginmc-extras.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "${mc_range}"
+  }
+}

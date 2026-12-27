@@ -1,0 +1,68 @@
+dialog:
+  login:
+    title: "<gradient:#a855f7:#6366f1><bold>✦ LoginMC ✦</bold></gradient>"
+    body: "<gray>Tekrar hoş geldin, <white><player></white>!<newline><gray>Devam etmek için şifreni gir."
+    password-label: "<white>Şifre"
+    button: "<green>Giriş Yap"
+  register:
+    title: "<gradient:#22d3ee:#6366f1><bold>✦ Kayıt Ol ✦</bold></gradient>"
+    body: "<gray>Hoş geldin, <white><player></white>!<newline><gray>Hesap oluşturmak için bir şifre belirle.<newline><dark_gray>(en az <min> karakter)"
+    password-label: "<white>Şifre"
+    confirm-label: "<white>Şifre (tekrar)"
+    button: "<green>Kayıt Ol"
+  cancel: "<red>İptal"
+
+error:
+  empty: "<red>✖ Şifre boş olamaz!"
+  wrong-password: "<red>✖ Yanlış şifre! <gray>Kalan hak: <white><left>"
+  too-short: "<red>✖ Şifre en az <min> karakter olmalı!"
+  too-long: "<red>✖ Şifre en fazla <max> karakter olabilir!"
+  mismatch: "<red>✖ Şifreler uyuşmuyor!"
+  ip-limit: "<red>✖ Bu IP adresinden daha fazla hesap açılamaz!"
+
+title:
+  login:
+    main: "<gradient:#a855f7:#6366f1><bold>Giriş Yap</bold></gradient>"
+    sub: "<gray><white>/login <şifre></white> yaz"
+  register:
+    main: "<gradient:#22d3ee:#6366f1><bold>Kayıt Ol</bold></gradient>"
+    sub: "<gray><white>/register <şifre> <şifre></white> yaz"
+  success:
+    main: "<gradient:#4ade80:#22d3ee><bold>Hoş geldin!</bold></gradient>"
+    sub: "<white><player>"
+
+bossbar: "<light_purple>Giriş için kalan süre: <white><seconds>s"
+
+kick:
+  timeout: "<red>Giriş süresi doldu!"
+  cancelled: "<red>Giriş iptal edildi."
+  wrong-password: "<red>Çok fazla yanlış şifre girdin!"
+  already-online: "<red>Bu isimle oyunda zaten biri var!"
+  error: "<red>Bir hata oluştu, lütfen tekrar gir."
+  unregistered: "<yellow>Hesabın silindi. Tekrar girerek kayıt olabilirsin."
+
+msg:
+  session: "<green>Oturumun devam ediyor, otomatik giriş yapıldı."
+  registered: "<green>Başarıyla kayıt oldun!"
+  logged-in: "<green>Başarıyla giriş yaptın!"
+  locked-command: "<red>Giriş yapmadan komut kullanamazsın!"
+  already-logged-in: "<yellow>Zaten giriş yaptın."
+
+cmd:
+  players-only: "<red>Bu komutu sadece oyuncular kullanabilir."
+  no-permission: "<red>Bu komutu kullanma iznin yok."
+  no-account: "<red>Hesap bulunamadı."
+  changepassword:
+    usage: "<yellow>Kullanım: /changepassword <eski> <yeni>"
+    wrong-old: "<red>Eski şifre yanlış!"
+    changed: "<green>Şifren değiştirildi."
+  unregister:
+    done: "<green><player> hesabı silindi."
+    not-found: "<red>Bu isimde hesap yok."
+  reload: "<green>LoginMC yeniden yüklendi."
+  import:
+    unknown-source: "<red>Bilinmeyen kaynak. Desteklenen: <white>authme"
+    no-file: "<red>authme.db bulunamadı! Dosyayı şuraya at: <white><path>"
+    started: "<yellow>AuthMe verileri aktarılıyor..."
+    done: "<green>Aktarma tamamlandı: <white><imported></white> aktarıldı, <white><existing></white> zaten vardı, <white><unsupported></white> desteklenmeyen şifre, toplam <white><total></white>."
+    error: "<red>Aktarma başarısız oldu, konsola bak."

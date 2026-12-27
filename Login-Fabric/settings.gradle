@@ -1,0 +1,10 @@
+pluginManagement {
+    repositories {
+        maven { url = 'https://maven.fabricmc.net/' }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+rootProject.name = 'LoginMC-Fabric'
+include 'mc-1.21.11'   // Minecraft 1.21.11 (obfuscated, remap loom)
+include 'mc-26'        // Minecraft 26.x   (unobfuscated loom)

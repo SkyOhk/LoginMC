@@ -1,0 +1,5 @@
+// Plugins are declared once here so both sub projects share the same Loom version.
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}" apply false   // 1.21.11 and older
+    id 'net.fabricmc.fabric-loom'       version "${loom_version}" apply false   // 26.1 and newer
+}
